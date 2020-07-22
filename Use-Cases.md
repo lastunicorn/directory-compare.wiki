@@ -1,16 +1,65 @@
 # Pot
-## Get Pot
+
 ## Create Pot
+* actor: user
+* action: create a pot
+* data provided:
+  * pot's name
+  * target location (optional)
+* main scenario:
+  * verify that a pot with the same name does not exist already.
+  * create the pot
+  * return success
+* alternate scenario
+  * if pot already exists -> return error
+
+## Get Pot
+* actor: user
+* action: request the list of pots
+* main scenario
+  * retrieve all the pot names
+  * display them to user
 
 # Snapshot
-## Get Snapshot
-## Create Snapshot
-## Import Snapshot
 
-# BlackList
-## Add BlackList
-## Get BlackList
-## Remove BlackList
+## Create Snapshot
+* actor: user
+* action: create a snapshot
+* data provided:
+  * pot's name
+* main scenario:
+  * TBD
+
+## Get Snapshot
+* actor: user
+* action: request the list of snapshots for a pot
+* data provided:
+  * pot's name
+* main scenario
+  * retrieve all the snapshots for the specified pot
+  * display them to user
+
+## Import Snapshot
+* actor: user
+* action: import a snapshot into a pot
+* data provided:
+  * source snapshot file name
+  * destination pot's name
+* main scenario
+  * load the snapshot from file
+  * retrieve the pot specified by the snapshot
+  * if pot does not exist, create the pot with the name and target path specified by snapshot
+  * add snapshot to the pot
+* alternate scenario
+  * if pot specified by the snapshot does not exist -> create the pot with the name and target path specified by snapshot
+  * add the snapshot to the pot
+* alternate scenario
+  * if existing pot has different target than the one specified by the snapshot -> display error
+
+# Black List
+## Add Black List
+## Get Black List
+## Remove Black List
 
 # Other
 ## Compare Snapshots
