@@ -1,66 +1,66 @@
 # Pot
 
 ## Create Pot
-* actor: user
-* action: create a pot
-* data provided:
+* **actor**: user
+* **action**: create a pot
+* **data provided**:
   * pot's name
   * target location (optional)
-* main scenario:
+* **main scenario**:
   * verify that a pot with the same name does not exist already.
   * create the pot
   * return success
-* alternate scenario
+* **alternate scenario**:
   * if pot already exists -> return error
 
 ## View all Pots
-* actor: user
-* action: request the list of pots
-* main scenario
+* **actor**: user
+* **action**: request the list of pots
+* **main scenario**:
   * retrieve info about all the pots
   * display them to user
 
 ## Get Pot
-* actor: user
-* action: request a specific pot
-* main scenario
+* **actor**: user
+* **action**: request a specific pot
+* **main scenario**:
   * retrieve the pot with the specified name
   * display it to the user
 
 # Snapshot
 
 ## Create Snapshot
-* actor: user
-* action: create a snapshot
-* data provided:
+* **actor**: user
+* **action**: create a snapshot
+* **data provided**:
   * pot's name
-* main scenario:
+* **main scenario**:
   * TBD
 
 ## Get Snapshot
-* actor: user
-* action: request the list of snapshots for a pot
-* data provided:
+* **actor**: user
+* **action**: request the list of snapshots for a pot
+* **data provided**:
   * pot's name
-* main scenario
+* **main scenario**:
   * retrieve all the snapshots for the specified pot
   * display them to user
 
 ## Import Snapshot
-* actor: user
-* action: import a snapshot into a pot
-* data provided:
+* **actor**: user
+* **action**: import a snapshot into a pot
+* **data provided**:
   * source snapshot file name
   * destination pot's name
-* main scenario
+* **main scenario**:
   * load the snapshot from file
   * retrieve the pot specified by the snapshot
   * if pot does not exist, create the pot with the name and target path specified by snapshot
   * add snapshot to the pot
-* alternate scenario
+* **alternate scenario**:
   * if pot specified by the snapshot does not exist -> create the pot with the name and target path specified by snapshot
   * add the snapshot to the pot
-* alternate scenario
+* **alternate scenario**:
   * if existing pot has different target than the one specified by the snapshot -> display error
 
 # Black List
