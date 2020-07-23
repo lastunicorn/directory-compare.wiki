@@ -13,12 +13,19 @@
 * alternate scenario
   * if pot already exists -> return error
 
-## Get Pot
+## View all Pots
 * actor: user
 * action: request the list of pots
 * main scenario
-  * retrieve all the pot names
+  * retrieve info about all the pots
   * display them to user
+
+## Get Pot
+* actor: user
+* action: request a specific pot
+* main scenario
+  * retrieve the pot with the specified name
+  * display it to the user
 
 # Snapshot
 
