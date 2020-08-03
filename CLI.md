@@ -24,20 +24,23 @@
 
 `import <file-path> <pot-name>` - Imports the snapshot from the specified file into the specified pot. If pot does not exist, it is created.
 
-`<snapshot-location>` is one of the following `pot~snapshot>path`
-- `pot` - [Mandatory] The name of the pot
+# Snapshot Location
+To locate a file or directory in a snapshot is necessary to provide: the pot, the snapshot inside the pot, the path of the file/directory inside the snapshot: `pot~snapshot>path`
+- `pot` - The name of the pot
 - `snapshot` - Identifies the snapshot inside the pot. It can be an index or a date.
   - Optional. If not provided, most recent snapshot is assumed.
-  - `index` - It is the index of the snapshot in the list of snapshots ordered by date in descending order. Index zero is the most recent snapshot.
-  - `date` - The date when the snapshot was created. The time-of-day component is optional
+  - `index` - It is the index of the snapshot in the list ordered by date in descending order. Index zero is the most recent snapshot.
+  - `date` - The date when the snapshot was created. The time-of-day component is optional. If time-of-day component is not provided and multiple snapshots exists for the same day, snapshot cannot be successfully identified.
 - `path` - The path inside the snapshot, that indicates a directory or file.
-  - Optional
-- Examples:
-  - mypot~1
-  - mypot~7
-  - mypot~5>directory/subdirectory/file.extension
-  - mypot~2020-05-12Z15:24:18>directory/subdirectory/file.extension
-  - mypot~2020-05-12>directory/subdirectory/file.extension
+
+## Examples:
+- `mypot` - The most recent snapshot from mypot.
+- `mypot~1` - The snapshot before the most recent one in mypot.
+- `mypot~7` - The 8th snapshot counted from the most recent one in mypot.
+- `mypot~5>directory/subdirectory/file.extension` - The `file.extension` file existing in the 6th snapshot counted from the most recent one in mypot.
+- `mypot~2020-05-12Z15:24:18>directory/subdirectory/file.extension` - The `file.extension` file existing in the snapshot taken at 2020-05-12 15:24:18 in mypot.
+- `mypot~2020-05-12>directory/subdirectory/file.extension` - The `file.extension` file existing in the assumed single snapshot taken at date 2020-05-12 in mypot.
+- `mypot>directory/subdirectory/file.extension` - The `file.extension` file existing in the most recent snapshot from mypot.
 
 # Analyze
 
