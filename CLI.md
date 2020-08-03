@@ -42,7 +42,7 @@ To locate a file or directory inside a snapshot the following pattern must be us
 - `mypot~2020-05-12>directory/subdirectory/file.extension` - The `file.extension` file existing in the assumed single snapshot taken at date 2020-05-12 in mypot.
 - `mypot>directory/subdirectory/file.extension` - The `file.extension` file existing in the most recent snapshot from mypot.
 
-# Analyze
+# Analyzes
 
 `compare <pot-name-1> <pot-name-2>` - Compares the last snapshots of the two pots and outputs the results in a directory on disk.
 
