@@ -25,7 +25,7 @@
 `import <file-path> <pot-name>` - Imports the snapshot from the specified file into the specified pot. If pot does not exist, it is created.
 
 # Snapshot Location
-To locate a file or directory in a snapshot is necessary to provide: the pot, the snapshot inside the pot, the path of the file or directory inside the snapshot: `pot~snapshot>path`
+To locate a file or directory inside a snapshot the following pattern must be used: `pot~snapshot>path`. It contains three important parts:
 - `pot` - The name of the pot
 - `snapshot` - Identifies the snapshot inside the pot. It can be an index or a date.
   - Optional. If not provided, most recent snapshot is assumed.
