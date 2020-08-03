@@ -35,7 +35,11 @@
 * **data provided**:
   * pot's name
 * **main scenario**:
-  * TBD
+  * open the pot
+  * start a disk analysis
+  * return a promise for progress monitoring
+* **alternate scenario**:
+  * If pot does not exist -> display error.
 
 ## Get Snapshot
 * **actor**: user
