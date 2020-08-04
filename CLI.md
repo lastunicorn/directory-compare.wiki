@@ -28,10 +28,11 @@
 To locate a file or directory inside a snapshot the following pattern must be used: `pot~snapshot>path`. It contains three important parts:
 - `pot` - The name of the pot
 - `snapshot` - Identifies the snapshot inside the pot. It can be an index or a date.
-  - Optional. If not provided, most recent snapshot is assumed.
+  - Optional. If it is not provided, most recent snapshot is assumed.
   - `index` - It is the index of the snapshot in the list ordered by date in descending order. Index zero is the most recent snapshot.
   - `date` - The date when the snapshot was created. The time-of-day component is optional. If time-of-day component is not provided and multiple snapshots exists for the same day, snapshot cannot be successfully identified.
 - `path` - The path inside the snapshot, that indicates a directory or file.
+  - Optional - If it is not provided, the location represents the entire snapshot.
 
 ## Examples:
 - `mypot` - The most recent snapshot from mypot.
