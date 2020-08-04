@@ -45,8 +45,13 @@ To locate a file or directory inside a snapshot the following pattern must be us
 
 # Analyzes
 
-`compare <pot-name-1> <pot-name-2>` - Compares the last snapshots of the two pots and outputs the results in a directory on disk.
+`compare <snapshot-location-1> <snapshot-location-2>`
+- Fully compares the two snapshots and outputs the results in a directory on disk.
+- The two snapshots can be from the same pot or not.
 
-`find-duplicates <pot-name-left> <pot-name-right> <check-file-exists>` - Displays duplicates between the two specified snapshots.
+`find-duplicates <snapshot-location-left> <snapshot-location-right> -x`
+- Displays duplicates between the two specified snapshots.
+- If only one snapshot is provided, duplicates are searched within the provided one.
+- `x` - Checks if both files exist on disk. If not, the duplicate is not displayed.
 
 `remove-duplicates ???` - ???
