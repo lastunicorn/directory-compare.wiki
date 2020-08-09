@@ -24,6 +24,18 @@
 
 `import <file-path> <pot-name>` - Imports the snapshot from the specified file into the specified pot. If pot does not exist, it is created.
 
+# Blacklist (not yet implemented)
+
+`blacklist -c <name>` - Creates a new blacklist.
+
+`blacklist <name>` - Displays the content of a blacklist.
+
+`blacklist -d <name>` - Deletes an existing blacklist.
+
+`blacklist -a <name> -p <path>` - Adds a path to the blacklist.
+
+`blacklist -r <name> -p <path>` - Removes a path from the blacklist.
+
 # Snapshot Location
 To locate a file or directory inside a snapshot the following pattern must be used: `pot~snapshot>path`. It contains three important parts:
 - `pot` - The name of the pot
