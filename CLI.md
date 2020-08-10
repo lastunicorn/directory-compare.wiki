@@ -26,15 +26,15 @@
 
 # Blacklist (not yet implemented)
 
-`blacklist -c <name> -p <pot-name>` - Creates a new blacklist.
+`blacklist -c <blacklist-name> -p <pot-name>` - Creates a new blacklist.
 
-`blacklist <name> -p <pot-name>` - Displays the content of a blacklist.
+`blacklist <blacklist-name> -p <pot-name>` - Displays the content of a blacklist.
 
-`blacklist -d <name> -p <pot-name>` - Deletes an existing blacklist.
+`blacklist -d <blacklist-name> -p <pot-name>` - Deletes an existing blacklist.
 
-`blacklist -a <name> -p <pot-name> -b <path>` - Adds a path to the blacklist.
+`blacklist -a <path> -p <pot-name> -b <blacklist-name>` - Adds a path to the blacklist.
 
-`blacklist -r <name> -p <pot-name> -b <path>` - Removes a path from the blacklist.
+`blacklist -r <path> -p <pot-name> -b <blacklist-name>` - Removes a path from the blacklist.
 
 # Snapshot Location
 To locate a file or directory inside a snapshot the following pattern must be used: `pot~snapshot>path`. It contains three important parts:
