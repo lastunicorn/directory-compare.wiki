@@ -20,17 +20,15 @@
 
 `read <pot-name>` - Create a new snapshot for the specified pot. Short for `snapshot -c <pot-name>`
 
-`blacklist ???` - ???
-
 `import <file-path> <pot-name>` - Imports the snapshot from the specified file into the specified pot. If pot does not exist, it is created.
 
-# Blacklist (not yet implemented)
+# Blacklist
 
-`blacklist -c <blacklist-name> -p <pot-name>` - Creates a new blacklist.
+`blacklist -c <blacklist-name> -p <pot-name>` - Creates a new blacklist. (not yet implemented)
+
+`blacklist -d <blacklist-name> -p <pot-name>` - Deletes an existing blacklist. (not yet implemented)
 
 `blacklist <blacklist-name> -p <pot-name>` - Displays the content of a blacklist.
-
-`blacklist -d <blacklist-name> -p <pot-name>` - Deletes an existing blacklist.
 
 `blacklist -a <path> -p <pot-name> -b <blacklist-name>` - Adds a path to the blacklist.
 
