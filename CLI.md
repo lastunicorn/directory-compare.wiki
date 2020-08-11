@@ -12,8 +12,6 @@
 
 `snapshot -c <pot-name>` - Create a new snapshot for the specified pot.
 
-`snapshot -c -p <pot-name>` - Create a new snapshot for the specified pot.
-
 `snapshot -d <snapshot-location>` - Delete the specified snapshot.
 
 `snapshot <snapshot-location>` - Displays the details of the snapshot.
