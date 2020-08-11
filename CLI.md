@@ -60,7 +60,7 @@ To locate a file or directory inside a snapshot the following pattern must be us
 - The two snapshots can be from the same pot or not.
 
 `find-duplicates <snapshot-location-left> <snapshot-location-right> -x`
-- Displays duplicates between the two specified snapshots.
+- Displays the duplicate files found between the two specified snapshots.
 - If only one snapshot is provided, duplicates are searched within the provided one.
 - `x` - Checks if both files exist on disk. If not, the duplicate is not displayed.
 
