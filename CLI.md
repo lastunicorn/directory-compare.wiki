@@ -18,7 +18,7 @@
 
 `read <pot-name>` - Create a new snapshot for the specified pot. Short for `snapshot -c <pot-name>`
 
-`import <file-path> <pot-name>` - Imports the snapshot from the specified file into the specified pot. If pot does not exist, it is created.
+`snapshot -i <file-path> -p <pot-name>` - Imports the snapshot from the specified file into the specified pot. If pot does not exist, it is created.
 
 # Blacklist
 
