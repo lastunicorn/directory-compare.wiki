@@ -43,7 +43,7 @@ To locate a file or directory inside a snapshot the following pattern must be us
   - Optional - If it is not provided, the location represents the entire snapshot.
 
 ## Examples:
-- `mypot` - The most recent snapshot from mypot.
+- `mypot` - The most recent snapshot from mypot. Identical with `mypot~0`.
 - `mypot~1` - The snapshot before the most recent one in mypot.
 - `mypot~7` - The 8th snapshot counted from the most recent one in mypot.
 - `mypot~5>directory/subdirectory/file.extension` - The `file.extension` file existing in the 6th snapshot counted from the most recent one in mypot.
