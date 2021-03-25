@@ -9,7 +9,6 @@
 * **main scenario**:
   * verify that a pot with the same name does not exist already.
   * create the pot
-  * return success
 * **alternate scenario**:
   * if pot already exists -> return error
 
